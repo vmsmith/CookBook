@@ -6,7 +6,7 @@
 ---   
 
 ## Pickled Turnips with Beet Root   
-Serve with [foul madamas]()     
+Serve with [foul madamas](https://github.com/vmsmith/CookBook/blob/master/veg_turnips_pickled.md)       
 
 #### Ingredients
 * 2 medium turnips (navets), approximately 350–400 g total
