@@ -86,6 +86,8 @@
 
 [Tomatoes, Roasted]() - Patricia Wells, p. 88  
 
+[Turnips, Pickled](https://github.com/vmsmith/CookBook/blob/master/veg_turnips_pickled.md)
+
 [Turnips, Glazed](https://github.com/vmsmith/CookBook/blob/master/veg_turnips_glazed.md)
 
 [Turnips, Mashed](https://github.com/vmsmith/CookBook/blob/master/veg_turnips_mashed.md)  
