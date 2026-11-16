@@ -52,7 +52,7 @@
 #### Accompaniments   
 * Warm Egyptian-style baladi bread or pita.
 * A plate of sliced radishes, cucumber, and perhaps scallions. The crunch is a wonderful contrast to the soft beans.
-* A little bowl of pickled turnips or other lightly pickled vegetables. Their acidity helps balance the richness.
+* A little bowl of [pickled turnips](https://github.com/vmsmith/CookBook/blob/master/veg_turnips_pickled.md) or other lightly pickled vegetables. Their acidity helps balance the richness.
 
 #### Dessert   
 * Light orange-and-almond cake, perhaps with a little orange blossom water and a spoonful of crème fraîche.    
