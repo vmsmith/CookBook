@@ -1,12 +1,12 @@
-[Calendar](https://github.com/vmsmith/CookBook/blob/master/vegetables.md)    
-[Cook Book](https://github.com/vmsmith/CookBook/blob/master/vegetables.md)   
+[Calendar](https://github.com/vmsmith/EDT/blob/master/calendar.md)    
+[Cook Book](https://github.com/vmsmith/CookBook/blob/master/README.md)   
 [Vegetables](https://github.com/vmsmith/CookBook/blob/master/vegetables.md)     
-[Notes](https://github.com/vmsmith/CookBook/blob/master/vegetables.md)     
+[Notes](https://github.com/vmsmith/CookBook/blob/master/notes.md)     
 
 ---   
 
 ## Pickled Turnips with Beet Root   
-Serve with [foul madamas](https://github.com/vmsmith/CookBook/blob/master/veg_turnips_pickled.md)       
+Serve with [foul madamas](https://github.com/vmsmith/CookBook/blob/master/beans_foul_medames.md)       
 
 #### Ingredients
 * 2 medium turnips (navets), approximately 350–400 g total
