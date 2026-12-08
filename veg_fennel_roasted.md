@@ -22,12 +22,13 @@
 1. Preheat oven to 400F / 200C.
 2. Remove the stalks from the fennel and discard; reserve the fronds.
 3. Cut the bulbs into thick wedges.
-
-
+4. In a bowl, whisk together the garlic, olive oil, lemon juice, white wine, turmeric, salt and white pepper.
 
 #### Directions   
 1. Remove the stalks from the fennel and discard; reserve the fronds.
 2. Cut the bulbs into thick wedges.
 3. Line a baking tray with parchment paper and lay the fennel wedges on top in one layer (they can overlap a bit).
-4. In a bowl, whisk together the garlic, olive oil, lemon juice, white wine, turmeric, salt and white pepper. Pour evenly over the fennel. Sprinkle the thyme/parsley and fennel fronds evenly over the top and cover tightly with foil.
-Bake for 60 minutes. Remove the foil and bake for another 30 minutes, or until desired tenderness.
+4. Pour the liquid evenly over the fennel.
+5. Sprinkle the thyme/parsley and fennel fronds evenly over the top and cover tightly with foil.
+6. Bake for 60 minutes.
+7. Remove the foil and bake for another 30 minutes, or until desired tenderness.
