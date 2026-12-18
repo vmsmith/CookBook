@@ -1,3 +1,11 @@
+[Calendar](https://github.com/vmsmith/EDT/blob/master/calendar.md)    
+[Cook Book](https://github.com/vmsmith/EDT/blob/master/README.md)    
+[Beans and Legumes](https://github.com/vmsmith/EDT/blob/master/beans_legumes.md)    
+[Notes](https://github.com/vmsmith/EDT/blob/master/notes.md)    
+
+-----    
+
+## Cassoulet for 4  
 
 
-[Cassoulet - Paula Wolfert - 4 Servings]    (https://github.com/vmsmith/CookBook/blob/master/beans_cassoulet-4_wolfert.md)
+
