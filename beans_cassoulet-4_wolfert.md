@@ -62,8 +62,8 @@
 ### Day Three
 
 #### Preparation:
-
-- Preheat the oven to 165°C (conventional heat), subject to Poterie Not's instructions concerning thermal shock.    
+1. Steam the duck leg confit, then pull the meat off the bone.
+2. Preheat the oven to 165°C (conventional heat), subject to Poterie Not's instructions concerning thermal shock.    
 
 #### Directions:   
 1. Remove the ragout from the refrigerator.   
@@ -73,9 +73,8 @@
 5. Cut the pancetta into smaller pieces, discarding excess fat.   
 6. Squeeze the cooked garlic out of the garlic head.   
 7. Make the garlic purée by blending the 25 g of hard pork fat, cooked garlic, raw garlic clove and a little water.   
-8. Stir the garlic purée into the ragout.   
-9. Steam the duck leg confit, then pull the meat off the bone.   
-10. Assemble the cassoulet as described below.   
+8. Stir the garlic purée into the ragout.    
+9. Assemble the cassoulet as described below.   
 
 #### Assembly and baking:
 1. Cut the pork skin and line the bottom of the cassoulet bowl.     
