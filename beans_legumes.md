@@ -16,9 +16,9 @@
 
 [Parmesan Braised Beans](https://github.com/vmsmith/CookBook/blob/master/beans_braised_parmesan.md)
 
-[Cassoulet - Paula Wolfert - Original Recipe]    (https://github.com/vmsmith/CookBook/blob/master/beans_cassoulet_wolfert.md)    
+[Cassoulet - Paula Wolfert - Original Recipe](https://github.com/vmsmith/CookBook/blob/master/beans_cassoulet_wolfert.md)    
 
-[Cassoulet - Paula Wolfert - 4 Servings]    (https://github.com/vmsmith/CookBook/blob/master/beans_cassoulet-4_wolfert.md)
+[Cassoulet - Paula Wolfert - 4 Servings](https://github.com/vmsmith/CookBook/blob/master/beans_cassoulet-4_wolfert.md)
 
 [Cassoulet - Anthony Bourdain](https://github.com/vmsmith/CookBook/blob/master/beans_cassoulet_bourdain.md)
 
