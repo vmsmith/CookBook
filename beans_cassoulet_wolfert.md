@@ -8,17 +8,17 @@
 ### Toulouse Cassoulet - Paula Wolfert   
 
 #### Ingredients   
-* 1+ pounds of boneless pork shoulder    
-* 1 1/2 pounds of fresh ham hock    
+* 1+ pounds (454+ gm) of boneless pork shoulder    
+* 1 1/2 (680 gm)  pounds of fresh ham hock    
 * 3/4 pounds of pork skin
 * 2 pounds (1 kilo) of Tarbais beans    
 * 2 medium onions, chopped    
 * 3 small carrots, cut into medium rounds
-* 1 pound of pancetta  
+* 1 pound (453 gm) of pancetta  
 * 1 whole head of garlic, unpeeled    
 * 4 small cloves of garlic, peeled
 * 1 large plum tomato peeled and seeded
-* 2 quarts of chicken stock   
+* 2 quarts (1,892 ml) of chicken stock   
 * 6 legs of *cuisse de canard confit*
 * 1 pound (500 grams) of Toulouse sausage
 * 1/4 pound of hard pork fat   
