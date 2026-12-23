@@ -44,7 +44,8 @@
 #### Preparation:
 - Chop the onion.   
 - Cut the carrot into medium rounds.   
-- Cut the pancetta into large cubes.   
+- Cut the pancetta into large cubes.
+- Peel and seed the tomato.  
 
 #### Directions:
 1. Simmer the pork skin in water until supple.    
