@@ -6,7 +6,7 @@
 ### Desserts  
 
 [Poached Pears](https://www.davidlebovitz.com/how-to-make-poached-pears/)   
-Link to David Berkowitz   
+Link to David Lebovitz   
 
 [Sicilian Almond Granita](https://github.com/vmsmith/CookBook/blob/master/dessert_almond_granita_sicilian.md)    
 
