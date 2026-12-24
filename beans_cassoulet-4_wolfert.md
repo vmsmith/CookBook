@@ -85,7 +85,11 @@
 5. Taste the ragout liquid and adjust the seasoning.   
 6. Pour enough liquid over the beans to just cover them, maintaining adequate headspace.    
 7. Drizzle with the reserved fat.   
-8. Bake at 165°C for approximately 1 1/2 hours, checking after one hour.   
+8. Bake at 165°C for approximately 1 1/2 hours, checking after one hour.
+   a. Gently bubbling, moist beans, developing crust — Continue as planned
+   b. Beans drying out — Add 30–60 ml of hot stock around the edges
+   c. Crust browning too quickly — Reduce the temperature to 135°C a little earlier
+   d. Excessive liquid — Continue baking uncovered at 165°C
 9. Prick the sausages and brown them in a skillet.   
 10. Reduce the oven temperature to 135°C.   
 11. Nestle the sausages into the top of the cassoulet and dust with fresh breadcrumbs.   
