@@ -6,7 +6,7 @@
 -----   
 
 ## Blanquette of Rabbit   
-
+[Adam Bryant YouTube](https://www.youtube.com/watch?v=jLYmNtVdpAg)    
 
 #### Ingredients   
 * 4 rabbit hind legs    
@@ -26,6 +26,7 @@
 
 #### Preparation    
 1. Preheat oven to 160C.
+2. Peel and diagonally slice the celery.   
 
 #### Directions   
 1. Heat the olive oil in a large, heavy-based ovenproof sauté pan (or deep casserole dish) over a medium heat.
