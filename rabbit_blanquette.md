@@ -21,7 +21,8 @@
 * 500 ml double cream or creme fraiche   
 * 50g Dijon mustard    
 * Sea salt flakes and freshly ground black pepper    
-* Olive oil   
+* Olive oil
+* Tarragon   
 
 #### Preparation    
 1. Soak the prunes (one hour).     
@@ -29,7 +30,8 @@
 3. Peel baby pearl onions.
 4. Turn the mushrooms.
 5. Peel potatoes.
-6. Preheat oven to 160C (fan).
+6. Chop the tarragon.   
+7. Preheat oven to 160C (fan).
 
 #### Directions   
 1. Heat the olive oil in a large, heavy-based ovenproof sauté pan (or deep casserole dish) over a medium heat.
