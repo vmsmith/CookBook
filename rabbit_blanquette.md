@@ -15,20 +15,13 @@
 * 12 smallish button mushrooms, stalks removed (turned)  
 * 12 small new potatoes, peeled   
 * 250 ml white wine (Chardonnay)   
-
-* 2 onions, thinly sliced
-
 * 1 bulb of garlic, halved widthways
-
 * 12 plump Agen prunes (if using regular prunes, soak them in warm water for 1 hour)
-
-
-* 1 litre good-quality white chicken stock 
-
-* 500 ml double cream
-* 50g Dijon mustard
-* Sea salt flakes and freshly ground black pepper
-* Olive oil  
+* 1 litre good-quality white chicken stock   
+* 500 ml double cream or creme fraiche   
+* 50g Dijon mustard    
+* Sea salt flakes and freshly ground black pepper    
+* Olive oil   
 
 #### Preparation    
 1. Soak the prunes (one hour).     
