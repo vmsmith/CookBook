@@ -1,11 +1,13 @@
-[Cook Book](https://github.com/vmsmith/CookBook/blob/master/README.md)  
+[Calendar](https://github.com/vmsmith/EDT/blob/master/calendar.md)     
+[Cook Book](https://github.com/vmsmith/CookBook/blob/master/README.md)         
+[Soups](https://github.com/vmsmith/CookBook/blob/master/soups.md)     
+[Notes](https://github.com/vmsmith/CookBook/blob/master/notes.md)     
 
-[Soups](https://github.com/vmsmith/CookBook/blob/master/soups.md)
+-----   
 
 ### Borscht with beef  
 
-#### Ingredients  
-
+#### Ingredients    
 * Olive oil or vegetable oil  
 * A slice of bone-in beef shank with a lot of meat, excess fat trimmed  
 * 1 medium onion, chopped (about 3/4 cups)  
@@ -19,8 +21,7 @@
 * 1/2 cup sour cream  
 * Salt and freshly ground black pepper to taste  
 
-#### Preparation
-
+#### Preparation     
 1. Chop the onions  
 2. Peel and chop the beets  
 3. Peel and chop the carrots  
@@ -36,7 +37,7 @@
 
 3. Add four cups of broth and bring to a boil. Lower the heat to a simmer, cover and cook until the meat is falling-off-the-bone tender, about 1 hour 30 minutes.  
 
-4. While the beef is cooking, prep the onions, beets, and carrots. Toss the beets and carrots with a teaspoon or two of olive oil and spread them out in a single layer on a foil lined roasting pan. Roast in a 400°F oven for 15 minutes.  
+4. While the beef is cooking, prep the beets and carrots. Toss the beets and carrots with a teaspoon or two of olive oil and spread them out in a single layer on a foil lined roasting pan. Roast in a 400°F oven for 15 minutes.  
 
 5. Toss the potatoes with olive oil and make room for them in the roasting pan, and roast everything an additional 15 minutes.  
 
